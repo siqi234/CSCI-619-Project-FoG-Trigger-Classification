@@ -1,0 +1,967 @@
+image_path,floor_pattern_changes,tight_turn,dual_tasking,narrow_passage,distraction,dataset_type
+ExoNet\DS-T-LG\['IMG_13_1'] frame 19836.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 55092.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_1'] frame 20280.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 83226.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_03_4'] frame 47418.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 23322.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_25_2'] frame 27012.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_3'] frame 60510.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_28_2'] frame 61062.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 36936.jpg,0,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_01_2'] frame 34914.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_18_2'] frame 95370.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_09_1'] frame 58464.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 61134.jpg,1,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 85098.jpg,0,1,1,0,0,train
+ExoNet\DS-T-LG\['IMG_27_1'] frame 62538.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 34548.jpg,1,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 64482.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 28674.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 20736.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 83502.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_2'] frame 86760.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 4296.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_18_2'] frame 53976.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 90570.jpg,0,1,0,1,1,train
+ExoNet\DS-T-LG\['IMG_03_3'] frame 78654.jpg,0,1,0,1,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 52302.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 28866.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6468.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 96282.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 89778.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_1'] frame 9636.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_11_1'] frame 40332.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_01_2'] frame 33558.jpg,1,1,0,1,0,train
+ExoNet\DS-T-LG\['IMG_22_1'] frame 9798.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 20514.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_2'] frame 5670.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_2'] frame 90168.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 50604.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6336.jpg,1,0,0,1,1,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 64668.jpg,0,0,0,1,0,train
+ExoNet\DW-S\['IMG_26_1'] frame 42588.jpg,0,1,0,1,0,train
+ExoNet\DW-S\['IMG_07_1'] frame 20376.jpg,0,0,0,1,0,train
+ExoNet\DW-S\['IMG_27_1'] frame 71886.jpg,0,0,0,1,0,train
+ExoNet\DW-T-O\['IMG_15_1'] frame 101496.jpg,0,1,0,1,0,train
+ExoNet\DW-T-O\['IMG_19_1'] frame 102198.jpg,0,0,1,0,0,train
+ExoNet\DW-T-O\['IMG_22_2'] frame 75348.jpg,0,0,1,1,0,train
+ExoNet\DW-T-O\['IMG_07_1'] frame 86472.jpg,0,0,1,0,0,train
+ExoNet\IS-T-LG\['IMG_16_2'] frame 5454.jpg,1,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_12_1'] frame 31650.jpg,0,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_20_1'] frame 56334.jpg,0,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_25_1'] frame 23424.jpg,0,1,0,1,0,train
+ExoNet\LG-T-IS\['IMG_22_1'] frame 95286.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_28_2'] frame 35820.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_01_3'] frame 74796.jpg,1,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 36294.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 15132.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_29_1'] frame 4776.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 31386.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_13_2'] frame 25128.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_06_1'] frame 81198.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 36576.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 12198.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_27_1'] frame 21990.jpg,0,1,1,0,0,train
+ExoNet\LG-T-IS\['IMG_16_2'] frame 27600.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_12_1'] frame 80994.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 55500.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_1'] frame 2202.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 14070.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 70734.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_28_1'] frame 12348.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 24342.jpg,0,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_24_1'] frame 86508.jpg,1,1,0,1,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 15798.jpg,0,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_13_2'] frame 34566.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_17_2'] frame 2028.jpg,1,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_1'] frame 7410.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_06_1'] frame 62394.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 54726.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 37686.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_21_1'] frame 3714.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_05_1'] frame 38142.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 82026.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_07_1'] frame 3726.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_22_1'] frame 98592.jpg,0,0,0,1,1,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 28182.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_25_1'] frame 69996.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_28_2'] frame 14508.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_13_1'] frame 38376.jpg,0,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 10758.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 55578.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 12204.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 57006.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_16_2'] frame 63006.jpg,0,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_20_1'] frame 89514.jpg,1,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_27_1'] frame 13698.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_21_1'] frame 19086.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 25638.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_28_1'] frame 93858.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_27_2'] frame 99396.jpg,0,0,0,1,0,train
+ExoNet\LG-T-DS\['IMG_25_2'] frame 5460.jpg,1,1,0,1,0,train
+ExoNet\LG-T-DS\['IMG_24_1'] frame 57072.jpg,1,0,1,0,0,train
+ExoNet\LG-T-DS\['IMG_23_1'] frame 11616.jpg,0,0,0,1,0,train
+ExoNet\LG-T-DS\['IMG_19_1'] frame 94734.jpg,0,0,0,0,0,train
+ExoNet\LG-T-DS\['IMG_22_1'] frame 21084.jpg,0,0,0,0,0,train
+ExoNet\LG-T-DS\['IMG_23_1'] frame 51078.jpg,0,1,0,0,0,train
+ExoNet\LG-T-DS\['IMG_12_1'] frame 74586.jpg,0,0,0,0,1,train
+ExoNet\LG-T-DS\['IMG_27_2'] frame 35898.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_22_1'] frame 16860.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_05_1'] frame 45072.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 35886.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 49038.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 9504.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 101676.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_03_4'] frame 17850.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_22_2'] frame 73734.jpg,1,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_14_2'] frame 90492.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 83574.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_19_1'] frame 27990.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_2'] frame 78588.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 26598.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_15_2'] frame 70272.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 103674.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 26586.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 54930.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 95868.jpg,0,0,0,1,1,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 21336.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_13_2'] frame 39066.jpg,1,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 35772.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_4'] frame 29712.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 46398.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 34230.jpg,0,1,0,0,1,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 46350.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 4254.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_2'] frame 7410.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 46506.jpg,0,1,0,0,1,train
+ExoNet\DS-T-LG\['IMG_09_1'] frame 67590.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 64686.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 75966.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 35760.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 30426.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_2'] frame 49860.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 54438.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_19_2'] frame 48828.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6324.jpg,0,0,0,1,1,train
+EgoHOS/test_indomain/image\ego4d_e7cda49b-1c03-4d74-a759-c2eeb96465b4_1800.jpg,1,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_b75bf090-1439-4b11-862b-d1dadab7f854_22200.jpg,1,0,0,0,0,train
+EgoHOS/test_indomain/image\ego4d_11fb6f55-4bf0-4992-ad15-d30a51447ab3_18150.jpg,0,0,1,0,1,train
+EgoHOS/test_indomain/image\ego4d_20f345f7-d592-4d52-851f-3ee4544a847d_6900.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\thu_throw_paperplane_RGB_throw_paperplane_cgy_3_65.jpg,0,0,1,1,0,train
+EgoHOS/test_indomain/image\ego4d_078f6bad-aa22-48bf-9df2-4d2f6ba7b556_3150.jpg,1,0,1,0,1,train
+EgoHOS/test_indomain/image\ego4d_cb8c7491-7751-49a6-9fca-257c38e971d1_12150.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_0afbf08b-09a5-4c15-a85a-5ebf88866443_22500.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_281a7f2e-74e0-45b8-b0ca-6f03b58ac6d9_5400.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_65c16752-c157-4a21-9654-d980f8fdf36c_600.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_df59a988-5814-4bc4-9445-93d50cef9b69_4200.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\thu_thumb_RGB_thumb_lhh_3_50.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_40eeac41-9ec3-4960-b0b3-77074a6ad5b3_51750.jpg,0,1,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_176e0cc4-f5f3-48a4-9032-7c9c04e003f9_21150.jpg,0,0,0,0,0,train
+EgoHOS/test_indomain/image\ego4d_46f5a400-654f-4aa3-8185-da5ea97bc1a6_7800.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_3ae87694-c71b-4564-9aea-8d65ba9cc19d_600.jpg,1,0,1,0,1,train
+ExoNet\DS-T-LG\['IMG_13_1'] frame 19836.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 55092.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_1'] frame 20280.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 83226.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_03_4'] frame 47418.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 23322.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_25_2'] frame 27012.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_3'] frame 60510.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_28_2'] frame 61062.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 36936.jpg,0,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_01_2'] frame 34914.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_18_2'] frame 95370.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_09_1'] frame 58464.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 61134.jpg,1,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 85098.jpg,0,1,1,0,0,train
+ExoNet\DS-T-LG\['IMG_27_1'] frame 62538.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 34548.jpg,1,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 64482.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 28674.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 20736.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 83502.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_2'] frame 86760.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 4296.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_18_2'] frame 53976.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 90570.jpg,0,1,0,1,1,train
+ExoNet\DS-T-LG\['IMG_03_3'] frame 78654.jpg,0,1,0,1,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 52302.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 28866.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6468.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 96282.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 89778.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_1'] frame 9636.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_11_1'] frame 40332.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_01_2'] frame 33558.jpg,1,1,0,1,0,train
+ExoNet\DS-T-LG\['IMG_22_1'] frame 9798.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 20514.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_2'] frame 5670.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_2'] frame 90168.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 50604.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6336.jpg,1,0,0,1,1,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 64668.jpg,0,0,0,1,0,train
+ExoNet\DW-S\['IMG_26_1'] frame 42588.jpg,0,1,0,1,0,train
+ExoNet\DW-S\['IMG_07_1'] frame 20376.jpg,0,0,0,1,0,train
+ExoNet\DW-S\['IMG_27_1'] frame 71886.jpg,0,0,0,1,0,train
+ExoNet\DW-T-O\['IMG_15_1'] frame 101496.jpg,0,1,0,1,0,train
+ExoNet\DW-T-O\['IMG_19_1'] frame 102198.jpg,0,0,1,0,0,train
+ExoNet\DW-T-O\['IMG_22_2'] frame 75348.jpg,0,0,1,1,0,train
+ExoNet\DW-T-O\['IMG_07_1'] frame 86472.jpg,0,0,1,0,0,train
+ExoNet\IS-T-LG\['IMG_16_2'] frame 5454.jpg,1,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_12_1'] frame 31650.jpg,0,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_20_1'] frame 56334.jpg,0,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_25_1'] frame 23424.jpg,0,1,0,1,0,train
+ExoNet\LG-T-IS\['IMG_22_1'] frame 95286.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_28_2'] frame 35820.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_01_3'] frame 74796.jpg,1,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 36294.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 15132.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_29_1'] frame 4776.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 31386.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_13_2'] frame 25128.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_06_1'] frame 81198.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 36576.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 12198.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_27_1'] frame 21990.jpg,0,1,1,0,0,train
+ExoNet\LG-T-IS\['IMG_16_2'] frame 27600.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_12_1'] frame 80994.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 55500.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_1'] frame 2202.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 14070.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 70734.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_28_1'] frame 12348.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 24342.jpg,0,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_24_1'] frame 86508.jpg,1,1,0,1,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 15798.jpg,0,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_13_2'] frame 34566.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_17_2'] frame 2028.jpg,1,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_1'] frame 7410.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_06_1'] frame 62394.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 54726.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 37686.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_21_1'] frame 3714.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_05_1'] frame 38142.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 82026.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_07_1'] frame 3726.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_22_1'] frame 98592.jpg,0,0,0,1,1,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 28182.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_25_1'] frame 69996.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_28_2'] frame 14508.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_13_1'] frame 38376.jpg,0,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 10758.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 55578.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 12204.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 57006.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_16_2'] frame 63006.jpg,0,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_20_1'] frame 89514.jpg,1,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_27_1'] frame 13698.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_21_1'] frame 19086.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 25638.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_28_1'] frame 93858.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_27_2'] frame 99396.jpg,0,0,0,1,0,train
+ExoNet\LG-T-DS\['IMG_25_2'] frame 5460.jpg,1,1,0,1,0,train
+ExoNet\LG-T-DS\['IMG_24_1'] frame 57072.jpg,1,0,1,0,0,train
+ExoNet\LG-T-DS\['IMG_23_1'] frame 11616.jpg,0,0,0,1,0,train
+ExoNet\LG-T-DS\['IMG_19_1'] frame 94734.jpg,0,0,0,0,0,train
+ExoNet\LG-T-DS\['IMG_22_1'] frame 21084.jpg,0,0,0,0,0,train
+ExoNet\LG-T-DS\['IMG_23_1'] frame 51078.jpg,0,1,0,0,0,train
+ExoNet\LG-T-DS\['IMG_12_1'] frame 74586.jpg,0,0,0,0,1,train
+ExoNet\LG-T-DS\['IMG_27_2'] frame 35898.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_22_1'] frame 16860.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_05_1'] frame 45072.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 35886.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 49038.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 9504.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 101676.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_03_4'] frame 17850.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_22_2'] frame 73734.jpg,1,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_14_2'] frame 90492.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 83574.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_19_1'] frame 27990.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_2'] frame 78588.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 26598.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_15_2'] frame 70272.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 103674.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 26586.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 54930.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 95868.jpg,0,0,0,1,1,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 21336.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_13_2'] frame 39066.jpg,1,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 35772.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_4'] frame 29712.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 46398.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 34230.jpg,0,1,0,0,1,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 46350.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 4254.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_2'] frame 7410.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 46506.jpg,0,1,0,0,1,train
+ExoNet\DS-T-LG\['IMG_09_1'] frame 67590.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 64686.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 75966.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 35760.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 30426.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_2'] frame 49860.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 54438.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_19_2'] frame 48828.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6324.jpg,0,0,0,1,1,train
+EgoHOS/test_indomain/image\ego4d_e7cda49b-1c03-4d74-a759-c2eeb96465b4_1800.jpg,1,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_b75bf090-1439-4b11-862b-d1dadab7f854_22200.jpg,1,0,0,0,0,train
+EgoHOS/test_indomain/image\ego4d_11fb6f55-4bf0-4992-ad15-d30a51447ab3_18150.jpg,0,0,1,0,1,train
+EgoHOS/test_indomain/image\ego4d_20f345f7-d592-4d52-851f-3ee4544a847d_6900.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\thu_throw_paperplane_RGB_throw_paperplane_cgy_3_65.jpg,0,0,1,1,0,train
+EgoHOS/test_indomain/image\ego4d_078f6bad-aa22-48bf-9df2-4d2f6ba7b556_3150.jpg,1,0,1,0,1,train
+EgoHOS/test_indomain/image\ego4d_cb8c7491-7751-49a6-9fca-257c38e971d1_12150.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_0afbf08b-09a5-4c15-a85a-5ebf88866443_22500.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_281a7f2e-74e0-45b8-b0ca-6f03b58ac6d9_5400.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_65c16752-c157-4a21-9654-d980f8fdf36c_600.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_df59a988-5814-4bc4-9445-93d50cef9b69_4200.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\thu_thumb_RGB_thumb_lhh_3_50.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_40eeac41-9ec3-4960-b0b3-77074a6ad5b3_51750.jpg,0,1,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_176e0cc4-f5f3-48a4-9032-7c9c04e003f9_21150.jpg,0,0,0,0,0,train
+EgoHOS/test_indomain/image\ego4d_46f5a400-654f-4aa3-8185-da5ea97bc1a6_7800.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_3ae87694-c71b-4564-9aea-8d65ba9cc19d_600.jpg,1,0,1,0,1,train
+ExoNet\DS-T-LG\['IMG_13_1'] frame 19836.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 55092.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_1'] frame 20280.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 83226.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_03_4'] frame 47418.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 23322.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_25_2'] frame 27012.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_3'] frame 60510.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_28_2'] frame 61062.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 36936.jpg,0,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_01_2'] frame 34914.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_18_2'] frame 95370.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_09_1'] frame 58464.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 61134.jpg,1,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 85098.jpg,0,1,1,0,0,train
+ExoNet\DS-T-LG\['IMG_27_1'] frame 62538.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 34548.jpg,1,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 64482.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 28674.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 20736.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 83502.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_2'] frame 86760.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 4296.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_18_2'] frame 53976.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 90570.jpg,0,1,0,1,1,train
+ExoNet\DS-T-LG\['IMG_03_3'] frame 78654.jpg,0,1,0,1,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 52302.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 28866.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6468.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 96282.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 89778.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_1'] frame 9636.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_11_1'] frame 40332.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_01_2'] frame 33558.jpg,1,1,0,1,0,train
+ExoNet\DS-T-LG\['IMG_22_1'] frame 9798.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 20514.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_2'] frame 5670.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_2'] frame 90168.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 50604.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6336.jpg,1,0,0,1,1,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 64668.jpg,0,0,0,1,0,train
+ExoNet\DW-S\['IMG_26_1'] frame 42588.jpg,0,1,0,1,0,train
+ExoNet\DW-S\['IMG_07_1'] frame 20376.jpg,0,0,0,1,0,train
+ExoNet\DW-S\['IMG_27_1'] frame 71886.jpg,0,0,0,1,0,train
+ExoNet\DW-T-O\['IMG_15_1'] frame 101496.jpg,0,1,0,1,0,train
+ExoNet\DW-T-O\['IMG_19_1'] frame 102198.jpg,0,0,1,0,0,train
+ExoNet\DW-T-O\['IMG_22_2'] frame 75348.jpg,0,0,1,1,0,train
+ExoNet\DW-T-O\['IMG_07_1'] frame 86472.jpg,0,0,1,0,0,train
+ExoNet\IS-T-LG\['IMG_16_2'] frame 5454.jpg,1,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_12_1'] frame 31650.jpg,0,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_20_1'] frame 56334.jpg,0,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_25_1'] frame 23424.jpg,0,1,0,1,0,train
+ExoNet\LG-T-IS\['IMG_22_1'] frame 95286.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_28_2'] frame 35820.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_01_3'] frame 74796.jpg,1,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 36294.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 15132.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_29_1'] frame 4776.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 31386.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_13_2'] frame 25128.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_06_1'] frame 81198.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 36576.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 12198.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_27_1'] frame 21990.jpg,0,1,1,0,0,train
+ExoNet\LG-T-IS\['IMG_16_2'] frame 27600.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_12_1'] frame 80994.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 55500.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_1'] frame 2202.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 14070.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 70734.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_28_1'] frame 12348.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 24342.jpg,0,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_24_1'] frame 86508.jpg,1,1,0,1,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 15798.jpg,0,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_13_2'] frame 34566.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_17_2'] frame 2028.jpg,1,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_1'] frame 7410.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_06_1'] frame 62394.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 54726.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 37686.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_21_1'] frame 3714.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_05_1'] frame 38142.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 82026.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_07_1'] frame 3726.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_22_1'] frame 98592.jpg,0,0,0,1,1,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 28182.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_25_1'] frame 69996.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_28_2'] frame 14508.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_13_1'] frame 38376.jpg,0,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 10758.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 55578.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 12204.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 57006.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_16_2'] frame 63006.jpg,0,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_20_1'] frame 89514.jpg,1,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_27_1'] frame 13698.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_21_1'] frame 19086.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 25638.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_28_1'] frame 93858.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_27_2'] frame 99396.jpg,0,0,0,1,0,train
+ExoNet\LG-T-DS\['IMG_25_2'] frame 5460.jpg,1,1,0,1,0,train
+ExoNet\LG-T-DS\['IMG_24_1'] frame 57072.jpg,1,0,1,0,0,train
+ExoNet\LG-T-DS\['IMG_23_1'] frame 11616.jpg,0,0,0,1,0,train
+ExoNet\LG-T-DS\['IMG_19_1'] frame 94734.jpg,0,0,0,0,0,train
+ExoNet\LG-T-DS\['IMG_22_1'] frame 21084.jpg,0,0,0,0,0,train
+ExoNet\LG-T-DS\['IMG_23_1'] frame 51078.jpg,0,1,0,0,0,train
+ExoNet\LG-T-DS\['IMG_12_1'] frame 74586.jpg,0,0,0,0,1,train
+ExoNet\LG-T-DS\['IMG_27_2'] frame 35898.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_22_1'] frame 16860.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_05_1'] frame 45072.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 35886.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 49038.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 9504.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 101676.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_03_4'] frame 17850.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_22_2'] frame 73734.jpg,1,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_14_2'] frame 90492.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 83574.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_19_1'] frame 27990.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_2'] frame 78588.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 26598.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_15_2'] frame 70272.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 103674.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 26586.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 54930.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 95868.jpg,0,0,0,1,1,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 21336.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_13_2'] frame 39066.jpg,1,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 35772.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_4'] frame 29712.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 46398.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 34230.jpg,0,1,0,0,1,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 46350.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 4254.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_2'] frame 7410.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 46506.jpg,0,1,0,0,1,train
+ExoNet\DS-T-LG\['IMG_09_1'] frame 67590.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 64686.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 75966.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 35760.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 30426.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_2'] frame 49860.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 54438.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_19_2'] frame 48828.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6324.jpg,0,0,0,1,1,train
+EgoHOS/test_indomain/image\ego4d_e7cda49b-1c03-4d74-a759-c2eeb96465b4_1800.jpg,1,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_b75bf090-1439-4b11-862b-d1dadab7f854_22200.jpg,1,0,0,0,0,train
+EgoHOS/test_indomain/image\ego4d_11fb6f55-4bf0-4992-ad15-d30a51447ab3_18150.jpg,0,0,1,0,1,train
+EgoHOS/test_indomain/image\ego4d_20f345f7-d592-4d52-851f-3ee4544a847d_6900.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\thu_throw_paperplane_RGB_throw_paperplane_cgy_3_65.jpg,0,0,1,1,0,train
+EgoHOS/test_indomain/image\ego4d_078f6bad-aa22-48bf-9df2-4d2f6ba7b556_3150.jpg,1,0,1,0,1,train
+EgoHOS/test_indomain/image\ego4d_cb8c7491-7751-49a6-9fca-257c38e971d1_12150.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_0afbf08b-09a5-4c15-a85a-5ebf88866443_22500.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_281a7f2e-74e0-45b8-b0ca-6f03b58ac6d9_5400.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_65c16752-c157-4a21-9654-d980f8fdf36c_600.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_df59a988-5814-4bc4-9445-93d50cef9b69_4200.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\thu_thumb_RGB_thumb_lhh_3_50.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_40eeac41-9ec3-4960-b0b3-77074a6ad5b3_51750.jpg,0,1,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_176e0cc4-f5f3-48a4-9032-7c9c04e003f9_21150.jpg,0,0,0,0,0,train
+EgoHOS/test_indomain/image\ego4d_46f5a400-654f-4aa3-8185-da5ea97bc1a6_7800.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_3ae87694-c71b-4564-9aea-8d65ba9cc19d_600.jpg,1,0,1,0,1,train
+ExoNet\DS-T-LG\['IMG_13_1'] frame 19836.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 55092.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_1'] frame 20280.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 83226.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_03_4'] frame 47418.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 23322.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_25_2'] frame 27012.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_3'] frame 60510.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_28_2'] frame 61062.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 36936.jpg,0,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_01_2'] frame 34914.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_18_2'] frame 95370.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_09_1'] frame 58464.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 61134.jpg,1,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 85098.jpg,0,1,1,0,0,train
+ExoNet\DS-T-LG\['IMG_27_1'] frame 62538.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 34548.jpg,1,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 64482.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 28674.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 20736.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 83502.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_2'] frame 86760.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 4296.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_18_2'] frame 53976.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 90570.jpg,0,1,0,1,1,train
+ExoNet\DS-T-LG\['IMG_03_3'] frame 78654.jpg,0,1,0,1,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 52302.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 28866.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6468.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 96282.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 89778.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_1'] frame 9636.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_11_1'] frame 40332.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_01_2'] frame 33558.jpg,1,1,0,1,0,train
+ExoNet\DS-T-LG\['IMG_22_1'] frame 9798.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 20514.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_2'] frame 5670.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_2'] frame 90168.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 50604.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6336.jpg,1,0,0,1,1,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 64668.jpg,0,0,0,1,0,train
+ExoNet\DW-S\['IMG_26_1'] frame 42588.jpg,0,1,0,1,0,train
+ExoNet\DW-S\['IMG_07_1'] frame 20376.jpg,0,0,0,1,0,train
+ExoNet\DW-S\['IMG_27_1'] frame 71886.jpg,0,0,0,1,0,train
+ExoNet\DW-T-O\['IMG_15_1'] frame 101496.jpg,0,1,0,1,0,train
+ExoNet\DW-T-O\['IMG_19_1'] frame 102198.jpg,0,0,1,0,0,train
+ExoNet\DW-T-O\['IMG_22_2'] frame 75348.jpg,0,0,1,1,0,train
+ExoNet\DW-T-O\['IMG_07_1'] frame 86472.jpg,0,0,1,0,0,train
+ExoNet\IS-T-LG\['IMG_16_2'] frame 5454.jpg,1,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_12_1'] frame 31650.jpg,0,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_20_1'] frame 56334.jpg,0,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_25_1'] frame 23424.jpg,0,1,0,1,0,train
+ExoNet\LG-T-IS\['IMG_22_1'] frame 95286.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_28_2'] frame 35820.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_01_3'] frame 74796.jpg,1,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 36294.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 15132.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_29_1'] frame 4776.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 31386.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_13_2'] frame 25128.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_06_1'] frame 81198.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 36576.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 12198.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_27_1'] frame 21990.jpg,0,1,1,0,0,train
+ExoNet\LG-T-IS\['IMG_16_2'] frame 27600.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_12_1'] frame 80994.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 55500.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_1'] frame 2202.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 14070.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 70734.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_28_1'] frame 12348.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 24342.jpg,0,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_24_1'] frame 86508.jpg,1,1,0,1,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 15798.jpg,0,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_13_2'] frame 34566.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_17_2'] frame 2028.jpg,1,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_1'] frame 7410.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_06_1'] frame 62394.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 54726.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 37686.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_21_1'] frame 3714.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_05_1'] frame 38142.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 82026.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_07_1'] frame 3726.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_22_1'] frame 98592.jpg,0,0,0,1,1,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 28182.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_25_1'] frame 69996.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_28_2'] frame 14508.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_13_1'] frame 38376.jpg,0,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 10758.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 55578.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 12204.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 57006.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_16_2'] frame 63006.jpg,0,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_20_1'] frame 89514.jpg,1,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_27_1'] frame 13698.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_21_1'] frame 19086.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 25638.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_28_1'] frame 93858.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_27_2'] frame 99396.jpg,0,0,0,1,0,train
+ExoNet\LG-T-DS\['IMG_25_2'] frame 5460.jpg,1,1,0,1,0,train
+ExoNet\LG-T-DS\['IMG_24_1'] frame 57072.jpg,1,0,1,0,0,train
+ExoNet\LG-T-DS\['IMG_23_1'] frame 11616.jpg,0,0,0,1,0,train
+ExoNet\LG-T-DS\['IMG_19_1'] frame 94734.jpg,0,0,0,0,0,train
+ExoNet\LG-T-DS\['IMG_22_1'] frame 21084.jpg,0,0,0,0,0,train
+ExoNet\LG-T-DS\['IMG_23_1'] frame 51078.jpg,0,1,0,0,0,train
+ExoNet\LG-T-DS\['IMG_12_1'] frame 74586.jpg,0,0,0,0,1,train
+ExoNet\LG-T-DS\['IMG_27_2'] frame 35898.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_22_1'] frame 16860.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_05_1'] frame 45072.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 35886.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 49038.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 9504.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 101676.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_03_4'] frame 17850.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_22_2'] frame 73734.jpg,1,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_14_2'] frame 90492.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 83574.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_19_1'] frame 27990.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_2'] frame 78588.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 26598.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_15_2'] frame 70272.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 103674.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 26586.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 54930.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 95868.jpg,0,0,0,1,1,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 21336.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_13_2'] frame 39066.jpg,1,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 35772.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_4'] frame 29712.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 46398.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 34230.jpg,0,1,0,0,1,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 46350.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 4254.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_2'] frame 7410.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 46506.jpg,0,1,0,0,1,train
+ExoNet\DS-T-LG\['IMG_09_1'] frame 67590.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 64686.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 75966.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 35760.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 30426.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_2'] frame 49860.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 54438.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_19_2'] frame 48828.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6324.jpg,0,0,0,1,1,train
+EgoHOS/test_indomain/image\ego4d_e7cda49b-1c03-4d74-a759-c2eeb96465b4_1800.jpg,1,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_b75bf090-1439-4b11-862b-d1dadab7f854_22200.jpg,1,0,0,0,0,train
+EgoHOS/test_indomain/image\ego4d_11fb6f55-4bf0-4992-ad15-d30a51447ab3_18150.jpg,0,0,1,0,1,train
+EgoHOS/test_indomain/image\ego4d_20f345f7-d592-4d52-851f-3ee4544a847d_6900.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\thu_throw_paperplane_RGB_throw_paperplane_cgy_3_65.jpg,0,0,1,1,0,train
+EgoHOS/test_indomain/image\ego4d_078f6bad-aa22-48bf-9df2-4d2f6ba7b556_3150.jpg,1,0,1,0,1,train
+EgoHOS/test_indomain/image\ego4d_cb8c7491-7751-49a6-9fca-257c38e971d1_12150.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_0afbf08b-09a5-4c15-a85a-5ebf88866443_22500.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_281a7f2e-74e0-45b8-b0ca-6f03b58ac6d9_5400.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_65c16752-c157-4a21-9654-d980f8fdf36c_600.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_df59a988-5814-4bc4-9445-93d50cef9b69_4200.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\thu_thumb_RGB_thumb_lhh_3_50.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_40eeac41-9ec3-4960-b0b3-77074a6ad5b3_51750.jpg,0,1,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_176e0cc4-f5f3-48a4-9032-7c9c04e003f9_21150.jpg,0,0,0,0,0,train
+EgoHOS/test_indomain/image\ego4d_46f5a400-654f-4aa3-8185-da5ea97bc1a6_7800.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_3ae87694-c71b-4564-9aea-8d65ba9cc19d_600.jpg,1,0,1,0,1,train
+ExoNet\DS-T-LG\['IMG_13_1'] frame 19836.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 55092.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_1'] frame 20280.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 83226.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_03_4'] frame 47418.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 23322.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_25_2'] frame 27012.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_3'] frame 60510.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_28_2'] frame 61062.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 36936.jpg,0,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_01_2'] frame 34914.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_18_2'] frame 95370.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_09_1'] frame 58464.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 61134.jpg,1,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 85098.jpg,0,1,1,0,0,train
+ExoNet\DS-T-LG\['IMG_27_1'] frame 62538.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 34548.jpg,1,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 64482.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 28674.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 20736.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 83502.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_2'] frame 86760.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 4296.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_18_2'] frame 53976.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 90570.jpg,0,1,0,1,1,train
+ExoNet\DS-T-LG\['IMG_03_3'] frame 78654.jpg,0,1,0,1,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 52302.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 28866.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6468.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 96282.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 89778.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_1'] frame 9636.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_11_1'] frame 40332.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_01_2'] frame 33558.jpg,1,1,0,1,0,train
+ExoNet\DS-T-LG\['IMG_22_1'] frame 9798.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 20514.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_2'] frame 5670.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_2'] frame 90168.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 50604.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6336.jpg,1,0,0,1,1,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 64668.jpg,0,0,0,1,0,train
+ExoNet\DW-S\['IMG_26_1'] frame 42588.jpg,0,1,0,1,0,train
+ExoNet\DW-S\['IMG_07_1'] frame 20376.jpg,0,0,0,1,0,train
+ExoNet\DW-S\['IMG_27_1'] frame 71886.jpg,0,0,0,1,0,train
+ExoNet\DW-T-O\['IMG_15_1'] frame 101496.jpg,0,1,0,1,0,train
+ExoNet\DW-T-O\['IMG_19_1'] frame 102198.jpg,0,0,1,0,0,train
+ExoNet\DW-T-O\['IMG_22_2'] frame 75348.jpg,0,0,1,1,0,train
+ExoNet\DW-T-O\['IMG_07_1'] frame 86472.jpg,0,0,1,0,0,train
+ExoNet\IS-T-LG\['IMG_16_2'] frame 5454.jpg,1,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_12_1'] frame 31650.jpg,0,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_20_1'] frame 56334.jpg,0,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_25_1'] frame 23424.jpg,0,1,0,1,0,train
+ExoNet\LG-T-IS\['IMG_22_1'] frame 95286.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_28_2'] frame 35820.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_01_3'] frame 74796.jpg,1,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 36294.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 15132.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_29_1'] frame 4776.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 31386.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_13_2'] frame 25128.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_06_1'] frame 81198.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 36576.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 12198.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_27_1'] frame 21990.jpg,0,1,1,0,0,train
+ExoNet\LG-T-IS\['IMG_16_2'] frame 27600.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_12_1'] frame 80994.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 55500.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_1'] frame 2202.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 14070.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 70734.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_28_1'] frame 12348.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 24342.jpg,0,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_24_1'] frame 86508.jpg,1,1,0,1,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 15798.jpg,0,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_13_2'] frame 34566.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_17_2'] frame 2028.jpg,1,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_1'] frame 7410.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_06_1'] frame 62394.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 54726.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 37686.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_21_1'] frame 3714.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_05_1'] frame 38142.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 82026.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_07_1'] frame 3726.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_22_1'] frame 98592.jpg,0,0,0,1,1,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 28182.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_25_1'] frame 69996.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_28_2'] frame 14508.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_13_1'] frame 38376.jpg,0,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 10758.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 55578.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 12204.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 57006.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_16_2'] frame 63006.jpg,0,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_20_1'] frame 89514.jpg,1,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_27_1'] frame 13698.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_21_1'] frame 19086.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 25638.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_28_1'] frame 93858.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_27_2'] frame 99396.jpg,0,0,0,1,0,train
+ExoNet\LG-T-DS\['IMG_25_2'] frame 5460.jpg,1,1,0,1,0,train
+ExoNet\LG-T-DS\['IMG_24_1'] frame 57072.jpg,1,0,1,0,0,train
+ExoNet\LG-T-DS\['IMG_23_1'] frame 11616.jpg,0,0,0,1,0,train
+ExoNet\LG-T-DS\['IMG_19_1'] frame 94734.jpg,0,0,0,0,0,train
+ExoNet\LG-T-DS\['IMG_22_1'] frame 21084.jpg,0,0,0,0,0,train
+ExoNet\LG-T-DS\['IMG_23_1'] frame 51078.jpg,0,1,0,0,0,train
+ExoNet\LG-T-DS\['IMG_12_1'] frame 74586.jpg,0,0,0,0,1,train
+ExoNet\LG-T-DS\['IMG_27_2'] frame 35898.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_22_1'] frame 16860.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_05_1'] frame 45072.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 35886.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 49038.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 9504.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 101676.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_03_4'] frame 17850.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_22_2'] frame 73734.jpg,1,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_14_2'] frame 90492.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 83574.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_19_1'] frame 27990.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_2'] frame 78588.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 26598.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_15_2'] frame 70272.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 103674.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 26586.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 54930.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 95868.jpg,0,0,0,1,1,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 21336.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_13_2'] frame 39066.jpg,1,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 35772.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_4'] frame 29712.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 46398.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 34230.jpg,0,1,0,0,1,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 46350.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 4254.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_2'] frame 7410.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 46506.jpg,0,1,0,0,1,train
+ExoNet\DS-T-LG\['IMG_09_1'] frame 67590.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 64686.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 75966.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 35760.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 30426.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_2'] frame 49860.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 54438.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_19_2'] frame 48828.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6324.jpg,0,0,0,1,1,train
+EgoHOS/test_indomain/image\ego4d_e7cda49b-1c03-4d74-a759-c2eeb96465b4_1800.jpg,1,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_b75bf090-1439-4b11-862b-d1dadab7f854_22200.jpg,1,0,0,0,0,train
+EgoHOS/test_indomain/image\ego4d_11fb6f55-4bf0-4992-ad15-d30a51447ab3_18150.jpg,0,0,1,0,1,train
+EgoHOS/test_indomain/image\ego4d_20f345f7-d592-4d52-851f-3ee4544a847d_6900.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\thu_throw_paperplane_RGB_throw_paperplane_cgy_3_65.jpg,0,0,1,1,0,train
+EgoHOS/test_indomain/image\ego4d_078f6bad-aa22-48bf-9df2-4d2f6ba7b556_3150.jpg,1,0,1,0,1,train
+EgoHOS/test_indomain/image\ego4d_cb8c7491-7751-49a6-9fca-257c38e971d1_12150.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_0afbf08b-09a5-4c15-a85a-5ebf88866443_22500.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_281a7f2e-74e0-45b8-b0ca-6f03b58ac6d9_5400.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_65c16752-c157-4a21-9654-d980f8fdf36c_600.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_df59a988-5814-4bc4-9445-93d50cef9b69_4200.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\thu_thumb_RGB_thumb_lhh_3_50.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_40eeac41-9ec3-4960-b0b3-77074a6ad5b3_51750.jpg,0,1,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_176e0cc4-f5f3-48a4-9032-7c9c04e003f9_21150.jpg,0,0,0,0,0,train
+EgoHOS/test_indomain/image\ego4d_46f5a400-654f-4aa3-8185-da5ea97bc1a6_7800.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_3ae87694-c71b-4564-9aea-8d65ba9cc19d_600.jpg,1,0,1,0,1,train
+ExoNet\DS-T-LG\['IMG_13_1'] frame 19836.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 55092.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_1'] frame 20280.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 83226.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_03_4'] frame 47418.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 23322.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_25_2'] frame 27012.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_3'] frame 60510.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_28_2'] frame 61062.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 36936.jpg,0,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_01_2'] frame 34914.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_18_2'] frame 95370.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_09_1'] frame 58464.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 61134.jpg,1,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 85098.jpg,0,1,1,0,0,train
+ExoNet\DS-T-LG\['IMG_27_1'] frame 62538.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 34548.jpg,1,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 64482.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 28674.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 20736.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 83502.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_2'] frame 86760.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 4296.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_18_2'] frame 53976.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 90570.jpg,0,1,0,1,1,train
+ExoNet\DS-T-LG\['IMG_03_3'] frame 78654.jpg,0,1,0,1,0,train
+ExoNet\DS-T-LG\['IMG_08_1'] frame 52302.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 28866.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6468.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 96282.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_20_1'] frame 89778.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_1'] frame 9636.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_11_1'] frame 40332.jpg,1,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_01_2'] frame 33558.jpg,1,1,0,1,0,train
+ExoNet\DS-T-LG\['IMG_22_1'] frame 9798.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 20514.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_2'] frame 5670.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_2'] frame 90168.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 50604.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6336.jpg,1,0,0,1,1,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 64668.jpg,0,0,0,1,0,train
+ExoNet\DW-S\['IMG_26_1'] frame 42588.jpg,0,1,0,1,0,train
+ExoNet\DW-S\['IMG_07_1'] frame 20376.jpg,0,0,0,1,0,train
+ExoNet\DW-S\['IMG_27_1'] frame 71886.jpg,0,0,0,1,0,train
+ExoNet\DW-T-O\['IMG_15_1'] frame 101496.jpg,0,1,0,1,0,train
+ExoNet\DW-T-O\['IMG_19_1'] frame 102198.jpg,0,0,1,0,0,train
+ExoNet\DW-T-O\['IMG_22_2'] frame 75348.jpg,0,0,1,1,0,train
+ExoNet\DW-T-O\['IMG_07_1'] frame 86472.jpg,0,0,1,0,0,train
+ExoNet\IS-T-LG\['IMG_16_2'] frame 5454.jpg,1,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_12_1'] frame 31650.jpg,0,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_20_1'] frame 56334.jpg,0,0,0,0,0,train
+ExoNet\IS-T-LG\['IMG_25_1'] frame 23424.jpg,0,1,0,1,0,train
+ExoNet\LG-T-IS\['IMG_22_1'] frame 95286.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_28_2'] frame 35820.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_01_3'] frame 74796.jpg,1,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 36294.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 15132.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_29_1'] frame 4776.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 31386.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_13_2'] frame 25128.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_06_1'] frame 81198.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 36576.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 12198.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_27_1'] frame 21990.jpg,0,1,1,0,0,train
+ExoNet\LG-T-IS\['IMG_16_2'] frame 27600.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_12_1'] frame 80994.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 55500.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_1'] frame 2202.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 14070.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 70734.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_28_1'] frame 12348.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 24342.jpg,0,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_24_1'] frame 86508.jpg,1,1,0,1,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 15798.jpg,0,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_13_2'] frame 34566.jpg,0,1,0,0,1,train
+ExoNet\LG-T-IS\['IMG_17_2'] frame 2028.jpg,1,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_26_1'] frame 7410.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_06_1'] frame 62394.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 54726.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_02_2'] frame 37686.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_21_1'] frame 3714.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_05_1'] frame 38142.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 82026.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_07_1'] frame 3726.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_22_1'] frame 98592.jpg,0,0,0,1,1,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 28182.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_25_1'] frame 69996.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_28_2'] frame 14508.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_13_1'] frame 38376.jpg,0,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_26_2'] frame 10758.jpg,1,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 55578.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_01_1'] frame 12204.jpg,1,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 57006.jpg,0,0,1,0,0,train
+ExoNet\LG-T-IS\['IMG_16_2'] frame 63006.jpg,0,0,0,0,1,train
+ExoNet\LG-T-IS\['IMG_20_1'] frame 89514.jpg,1,1,0,0,0,train
+ExoNet\LG-T-IS\['IMG_27_1'] frame 13698.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_21_1'] frame 19086.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_23_1'] frame 25638.jpg,0,0,0,1,0,train
+ExoNet\LG-T-IS\['IMG_28_1'] frame 93858.jpg,0,0,0,0,0,train
+ExoNet\LG-T-IS\['IMG_27_2'] frame 99396.jpg,0,0,0,1,0,train
+ExoNet\LG-T-DS\['IMG_25_2'] frame 5460.jpg,1,1,0,1,0,train
+ExoNet\LG-T-DS\['IMG_24_1'] frame 57072.jpg,1,0,1,0,0,train
+ExoNet\LG-T-DS\['IMG_23_1'] frame 11616.jpg,0,0,0,1,0,train
+ExoNet\LG-T-DS\['IMG_19_1'] frame 94734.jpg,0,0,0,0,0,train
+ExoNet\LG-T-DS\['IMG_22_1'] frame 21084.jpg,0,0,0,0,0,train
+ExoNet\LG-T-DS\['IMG_23_1'] frame 51078.jpg,0,1,0,0,0,train
+ExoNet\LG-T-DS\['IMG_12_1'] frame 74586.jpg,0,0,0,0,1,train
+ExoNet\LG-T-DS\['IMG_27_2'] frame 35898.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_22_1'] frame 16860.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_05_1'] frame 45072.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 35886.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 49038.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 9504.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 101676.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_03_4'] frame 17850.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_22_2'] frame 73734.jpg,1,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_14_2'] frame 90492.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 83574.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_19_1'] frame 27990.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_27_2'] frame 78588.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 26598.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_15_2'] frame 70272.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 103674.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 26586.jpg,0,0,1,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 54930.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 95868.jpg,0,0,0,1,1,train
+ExoNet\DS-T-LG\['IMG_23_1'] frame 21336.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_13_2'] frame 39066.jpg,1,0,0,0,1,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 35772.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_04_4'] frame 29712.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 46398.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 34230.jpg,0,1,0,0,1,train
+ExoNet\DS-T-LG\['IMG_29_1'] frame 46350.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_16_2'] frame 4254.jpg,0,0,0,1,0,train
+ExoNet\DS-T-LG\['IMG_26_2'] frame 7410.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_10_1'] frame 46506.jpg,0,1,0,0,1,train
+ExoNet\DS-T-LG\['IMG_09_1'] frame 67590.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_12_1'] frame 64686.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_1'] frame 75966.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_17_1'] frame 35760.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_21_1'] frame 30426.jpg,0,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_15_2'] frame 49860.jpg,0,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_16_1'] frame 54438.jpg,1,0,0,0,0,train
+ExoNet\DS-T-LG\['IMG_19_2'] frame 48828.jpg,1,1,0,0,0,train
+ExoNet\DS-T-LG\['IMG_26_1'] frame 6324.jpg,0,0,0,1,1,train
+EgoHOS/test_indomain/image\ego4d_e7cda49b-1c03-4d74-a759-c2eeb96465b4_1800.jpg,1,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_b75bf090-1439-4b11-862b-d1dadab7f854_22200.jpg,1,0,0,0,0,train
+EgoHOS/test_indomain/image\ego4d_11fb6f55-4bf0-4992-ad15-d30a51447ab3_18150.jpg,0,0,1,0,1,train
+EgoHOS/test_indomain/image\ego4d_20f345f7-d592-4d52-851f-3ee4544a847d_6900.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\thu_throw_paperplane_RGB_throw_paperplane_cgy_3_65.jpg,0,0,1,1,0,train
+EgoHOS/test_indomain/image\ego4d_078f6bad-aa22-48bf-9df2-4d2f6ba7b556_3150.jpg,1,0,1,0,1,train
+EgoHOS/test_indomain/image\ego4d_cb8c7491-7751-49a6-9fca-257c38e971d1_12150.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_0afbf08b-09a5-4c15-a85a-5ebf88866443_22500.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_281a7f2e-74e0-45b8-b0ca-6f03b58ac6d9_5400.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_65c16752-c157-4a21-9654-d980f8fdf36c_600.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_df59a988-5814-4bc4-9445-93d50cef9b69_4200.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\thu_thumb_RGB_thumb_lhh_3_50.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_40eeac41-9ec3-4960-b0b3-77074a6ad5b3_51750.jpg,0,1,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_176e0cc4-f5f3-48a4-9032-7c9c04e003f9_21150.jpg,0,0,0,0,0,train
+EgoHOS/test_indomain/image\ego4d_46f5a400-654f-4aa3-8185-da5ea97bc1a6_7800.jpg,0,0,1,0,0,train
+EgoHOS/test_indomain/image\ego4d_3ae87694-c71b-4564-9aea-8d65ba9cc19d_600.jpg,1,0,1,0,1,train
